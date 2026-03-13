@@ -384,7 +384,7 @@
       if (dangerous) {
         alert("WARNING: Malicious content detected!");
         result.className = "result danger";
-        html += `${data.prediction.toUpperCase()} DETECTED<br>`;
+        html += `🚨${data.prediction.toUpperCase()} DETECTED<br>`;
       } else {
         alert("Safe content");
         result.className = "result safe";

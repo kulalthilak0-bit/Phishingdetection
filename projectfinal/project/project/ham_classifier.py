@@ -6,10 +6,9 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import train_test_split
 from sklearn import metrics
 
-# Use the provided datasets in this workspace by default.
-HAM_PATH = "ham emails.csv"
+HAM_PATH = "ham_dataset_500.csv"
+# Prefer explicit spam CSVs found in this workspace.
 SPAM_CANDIDATES = (
-    "phishing emailss.csv",
     "SpamAssasin.csv",
     "PhishingEmailData.csv",
     "spamResults (3).csv",

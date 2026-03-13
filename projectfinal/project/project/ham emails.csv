@@ -1,0 +1,200 @@
+1. From: Amazon <order-update@amazon.in>  
+2. From: Amazon <noreply@amazon.in>  
+3. From: Amazon <shipment-tracking@amazon.in>  
+4. From: Amazon Prime <prime@amazon.com>  
+5. From: Amazon Pay <pay-noreply@amazon.in>  
+6. From: State Bank of India <noreply@sbi.co.in>  
+7. From: State Bank of India <alerts@sbi.co.in>  
+8. From: State Bank of India <yono@sbi.co.in>  
+9. From: HDFC Bank <noreply@hdfcbank.com>  
+10. From: HDFC Bank <alerts@hdfcbank.com>  
+11. From: HDFC Bank <netbanking@hdfcbank.com>  
+12. From: ICICI Bank <noreply@icicibank.com>  
+13. From: ICICI Bank <imobile@icicibank.com>  
+14. From: Axis Bank <noreply@axisbank.com>  
+15. From: Axis Bank <alerts@axisbank.com>  
+16. From: PhonePe <noreply@phonepe.com>  
+17. From: PhonePe <support@phonepe.com>  
+18. From: Google Pay <no-reply@google.com>  
+19. From: Google Pay <support@google.com>  
+20. From: Paytm <no-reply@paytm.com>  
+21. From: Paytm <support@paytm.com>  
+22. From: Flipkart <no-reply@flipkart.com>  
+23. From: Flipkart <orders-noreply@flipkart.com>  
+24. From: Flipkart <seller@flipkart.com>  
+25. From: Myntra <care@myntra.com>  
+26. From: Myntra <noreply@myntra.com>  
+27. From: India Post <customercare@indiapost.gov.in>  
+28. From: India Post <epostoffice@indiapost.gov.in>  
+29. From: IRCTC <etickets@irctc.co.in>  
+30. From: IRCTC <noreply@irctc.co.in>  
+31. From: Income Tax Department <no-reply@incometax.gov.in>  
+32. From: Income Tax Department <eportal@incometax.gov.in>  
+33. From: Microsoft <account-security@microsoft.com>  
+34. From: Microsoft <msft@microsoft.com>  
+35. From: Microsoft 365 <noreply@microsoft.com>  
+36. From: Microsoft Azure <noreply@microsoft.com>  
+37. From: Google <no-reply@accounts.google.com>  
+38. From: Google <google-noreply@google.com>  
+39. From: Apple <appleid@id.apple.com>  
+40. From: Apple <no_reply@email.apple.com>  
+41. From: LinkedIn <notifications-noreply@linkedin.com>  
+42. From: LinkedIn <security-noreply@linkedin.com>  
+43. From: Facebook <security@facebookmail.com>  
+44. From: Instagram <security@mail.instagram.com>  
+45. From: WhatsApp <no-reply@whatsapp.com>  
+46. From: Zoom <no-reply@zoom.us>  
+47. From: Jio <noreply@jiomail.com>  
+48. From: Jio <care@jiocare.com>  
+49. From: Airtel <noreply@airtel.com>  
+50. From: Airtel <myairtel@airtel.com>  
+51. From: Vi <noreply@myvi.in>  
+52. From: Vi <care@myvi.in>  
+53. From: MakeMyTrip <service@makemytrip.com>  
+54. From: MakeMyTrip <noreply@makemytrip.com>  
+55. From: Ola <noreply@ola.co.in>  
+56. From: Uber <noreply@uber.com>  
+57. From: Swiggy <noreply@swiggy.com>  
+58. From: Swiggy <support@swiggy.com>  
+59. From: Zomato <noreply@zomato.com>  
+60. From: Zomato <care@zomato.com>  
+61. From: Nykaa <care@nykaa.com>  
+62. From: Ajio <care@ajio.com>  
+63. From: BigBasket <care@bigbasket.com>  
+64. From: Blinkit <care@blinkit.com>  
+65. From: Meesho <care@meesho.com>  
+66. From: LIC <noreply@licindia.com>  
+67. From: LIC <policy@licindia.com>  
+68. From: EPFO <noreply@epfindia.gov.in>  
+69. From: UIDAI <help@uidai.gov.in>  
+70. From: DigiLocker <noreply@digilocker.gov.in>  
+71. From: Kotak Mahindra Bank <noreply@kotak.com>  
+72. From: Kotak Mahindra Bank <alerts@kotak.com>  
+73. From: Yes Bank <noreply@yesbank.in>  
+74. From: Punjab National Bank <noreply@pnbindia.in>  
+75. From: Canara Bank <noreply@canarabank.com>  
+76. From: Bank of Baroda <noreply@bankofbaroda.co.in>  
+77. From: Union Bank of India <noreply@unionbankofindia.co.in>  
+78. From: Indian Overseas Bank <noreply@iobnet.co.in>  
+79. From: IDBI Bank <noreply@idbibank.co.in>  
+80. From: RBL Bank <noreply@rblbank.com>  
+81. From: IndusInd Bank <noreply@indusind.com>  
+82. From: Federal Bank <noreply@federalbank.co.in>  
+83. From: South Indian Bank <noreply@sib.co.in>  
+84. From: Tata Neu <noreply@tataneu.com>  
+85. From: Reliance Retail <noreply@relianceretail.com>  
+86. From: JioMart <noreply@jiomart.com>  
+87. From: DMart <noreply@dmart.in>  
+88. From: Star Bazaar <noreply@tatastarbazaar.com>  
+89. From: Nature’s Basket <noreply@naturesbasket.co.in>  
+90. From: Tata Play <noreply@tataplay.com>  
+91. From: Airtel Xstream <noreply@airtelxstream.in>  
+92. From: JioFiber <noreply@jiocare.com>  
+93. From: BSNL <noreply@bsnl.co.in>  
+94. From: MTNL <noreply@mtnl.net.in>  
+95. From: ACT Fibernet <noreply@actcorp.in>  
+96. From: Excitel Broadband <noreply@excitel.com>  
+97. From: You Broadband <noreply@youbroadband.in>  
+98. From: Netflix <info@netflix.com>  
+99. From: Spotify <no-reply@spotify.com>  
+100. From: Disney+ Hotstar <noreply@hotstar.com>  
+101. From: Prime Video <primevideo-no-reply@amazon.com>  
+102. From: YouTube <no-reply@youtube.com>  
+103. From: Coursera <team@coursera.org>  
+104. From: Udemy <no-reply@udemy.com>  
+105. From: IndiGo <noreply@goindigo.in>  
+106. From: Air India <noreply@airindia.com>  
+107. From: Vistara <noreply@airvistara.com>  
+108. From: SpiceJet <noreply@spicejet.com>  
+109. From: FedEx <noreply@fedex.com>  
+110. From: DHL <noreply@dhl.com>  
+111. From: Blue Dart <noreply@bluedart.com>  
+112. From: DTDC <noreply@dtdc.com>  
+113. From: Cred <no-reply@cred.club>  
+114. From: Slice <no-reply@sliceit.com>  
+115. From: Simpl <no-reply@getsimpl.com>  
+116. From: Lazypay <no-reply@lazypay.in>  
+117. From: BharatPe <no-reply@bharatpe.com>  
+118. From: Mobikwik <no-reply@mobikwik.com>  
+119. From: Freecharge <no-reply@freecharge.in>  
+120. From: Zerodha <noreply@zerodha.com>  
+121. From: Groww <noreply@groww.in>  
+122. From: Upstox <noreply@upstox.com>  
+123. From: Angel One <noreply@angelone.in>  
+124. From: PayPal <service@paypal.com>  
+125. From: Ola Electric <noreply@olaelectric.com>  
+126. From: Zepto <noreply@zepto.com>  
+127. From: Dunzo <noreply@dunzo.com>  
+128. From: Grofers <noreply@grofers.com>  
+129. From: More Retail <noreply@more retail.in>  
+130. From: Spencer’s <noreply@spencersretail.com>  
+131. From: Lulu Hypermarket <noreply@lulugroup.in>  
+132. From: Passport Seva <noreply@passportindia.gov.in>  
+133. From: Voter Services <noreply@eci.gov.in>  
+134. From: MyGov India <noreply@mygov.in>  
+135. From: Ayushman Bharat <noreply@ndhm.gov.in>  
+136. From: PM Kisan <noreply@pmkisan.gov.in>  
+137. From: FASTag <noreply@nhai.org>  
+138. From: mParivahan <noreply@mparivahan.gov.in>  
+139. From: NSE India <noreply@nseindia.com>  
+140. From: BSE India <noreply@bseindia.com>  
+141. From: NPCI <noreply@npci.org.in>  
+142. From: Bharat BillPay <noreply@bbps.org.in>  
+143. From: KSEB <noreply@kseb.in>  
+144. From: BESCOM <noreply@bescom.co.in>  
+145. From: MSEDCL <noreply@mahavitaran.in>  
+146. From: Torrent Power <noreply@torrentpower.com>  
+147. From: Tata Power <noreply@tatapower.com>  
+148. From: Adani Electricity <noreply@adani.com>  
+149. From: BSES Rajdhani <noreply@bsesdelhi.com>  
+150. From: NDMC <noreply@ndmc.gov.in>  
+151. From: Amazon Seller Central <sellercentral@amazon.in>  
+152. From: Flipkart Seller <seller@flipkart.com>  
+153. From: Meesho Supplier <supplier@meesho.com>  
+154. From: Nykaa Fashion <fashion@nykaa.com>  
+155. From: Ajio Seller <seller@ajio.com>  
+156. From: Swiggy Partner <partner@swiggy.com>  
+157. From: Zomato Restaurant <restaurant@zomato.com>  
+158. From: Uber Eats <eats@uber.com>  
+159. From: JioFiber Billing <billing@jiocare.com>  
+160. From: Airtel Thanks <thanks@airtel.com>  
+161. From: Vi Priority <priority@myvi.in>  
+162. From: Tata Sky <noreply@tatasky.com>  
+163. From: Dish TV <noreply@dishtv.in>  
+164. From: Sun Direct <noreply@sundirect.in>  
+165. From: Hathway <noreply@hathway.com>  
+166. From: Tikona <noreply@tikona.in>  
+167. From: Asianet Broadband <noreply@asianet.co.in>  
+168. From: Kerala Vision <noreply@keralavisionisp.com>  
+169. From: Reliance Digital <noreply@reliancedigital.in>  
+170. From: Croma <noreply@croma.com>  
+171. From: Vijay Sales <noreply@vijaysales.com>  
+172. From: Poorvika <noreply@poorvika.com>  
+173. From: Samsung <noreply@samsung.com>  
+174. From: OnePlus <noreply@oneplus.com>  
+175. From: Xiaomi <noreply@xiaomi.com>  
+176. From: boAt <noreply@boat-lifestyle.com>  
+177. From: Noise <noreply@gonoise.com>  
+178. From: Boult Audio <noreply@boult audio.com>  
+179. From: pTron <noreply@ptron.in>  
+180. From: Zebronics <noreply@zebronics.com>  
+181. From: Ambrane <noreply@ambraneindia.com>  
+182. From: Portronics <noreply@portronics.com>  
+183. From: Syska <noreply@syska.com>  
+184. From: Wipro <noreply@wipro.com>  
+185. From: Havells <noreply@havells.com>  
+186. From: Bajaj Electricals <noreply@bajajelectricals.com>  
+187. From: Philips <noreply@philips.co.in>  
+188. From: Godrej <noreply@godrej.com>  
+189. From: Eureka Forbes <noreply@eurekaforbes.com>  
+190. From: Kent RO <noreply@kent.co.in>  
+191. From: AO Smith <noreply@aosmithindia.com>  
+192. From: Livpure <noreply@livpure.com>  
+193. From: Urban Company <noreply@urbancompany.com>  
+194. From: Housejoy <noreply@housejoy.in>  
+195. From: Justdial <noreply@justdial.com>  
+196. From: Sulekha <noreply@sulekha.com>  
+197. From: Practo <noreply@practo.com>  
+198. From: 1mg <noreply@1mg.com>  
+199. From: PharmEasy <noreply@pharmeasy.in>  
+200. From: Apollo Pharmacy <noreply@apollopharmacy.in>  

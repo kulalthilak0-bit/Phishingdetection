@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PhishGuard Login</title>
+  <style>
+    :root {
+      --bg-1: #0b1020;
+      --bg-2: #101c3b;
+      --accent: #f97316;
+      --accent-2: #e11d48;
+      --text: #e5e7eb;
+      --muted: #94a3b8;
+      --panel: #111827;
+      --panel-2: #0f172a;
+      --safe: #16a34a;
+      --danger: #ef4444;
+      --shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+      color: var(--text);
+      min-height: 100vh;
+      background:
+        radial-gradient(1200px 800px at 10% 10%, #1b2a52 0%, transparent 60%),
+        radial-gradient(1000px 600px at 90% 20%, #3b1022 0%, transparent 60%),
+        linear-gradient(180deg, var(--bg-1) 0%, var(--bg-2) 100%);
+      display: grid;
+      place-items: center;
+      padding: 32px 16px;
+    }
+
+    .app {
+      width: min(1100px, 100%);
+      display: grid;
+      grid-template-columns: 1.05fr 1.95fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .panel {
+      background: linear-gradient(160deg, rgba(17, 24, 39, 0.95), rgba(15, 23, 42, 0.98));
+      border: 1px solid rgba(148, 163, 184, 0.15);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      padding: 28px;
+      backdrop-filter: blur(8px);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      color: #0b1020;
+      letter-spacing: 0.5px;
+    }
+
+    h1, h2, h3 { margin: 0 0 10px; }
+    h1 { font-size: 26px; }
+    h2 { font-size: 20px; }
+    h3 { font-size: 16px; color: var(--muted); }
+
+    .subtle {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 18px;
+    }
+
+    label {
+      font-size: 13px;
+      color: var(--muted);
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      background: rgba(15, 23, 42, 0.9);
+      color: var(--text);
+      font-size: 14px;
+      outline: none;
+      transition: border 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    textarea { min-height: 140px; resize: vertical; }
+
+    input:focus, textarea:focus {
+      border-color: rgba(249, 115, 22, 0.7);
+      box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.2);
+    }
+
+    .btn {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #0b1020;
+      border: none;
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      box-shadow: 0 10px 25px rgba(225, 29, 72, 0.25);
+    }
+
+    .btn:active { transform: translateY(1px) scale(0.99); }
+
+    .ghost {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      box-shadow: none;
+    }
+
+    .login-form {
+      display: grid;
+      gap: 12px;
+    }
+
+    .options {
+      display: grid;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .option-btns {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .option-btns button {
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      background: rgba(15, 23, 42, 0.9);
+      color: var(--text);
+      font-weight: 600;
+      cursor: pointer;
+      transition: border 0.2s ease, transform 0.15s ease;
+    }
+
+    .option-btns button.active {
+      border-color: rgba(249, 115, 22, 0.8);
+      transform: translateY(-1px);
+    }
+
+    .tool-area {
+      display: grid;
+      gap: 18px;
+    }
+
+    .result {
+      margin-top: 8px;
+      font-weight: 700;
+    }
+
+    .safe { color: var(--safe); }
+    .danger { color: var(--danger); }
+
+    @media (max-width: 900px) {
+      .app { grid-template-columns: 1fr; }
+      .option-btns { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="app">
+    <section class="panel" id="loginPanel">
+      <div class="brand">
+        <div class="logo">PG</div>
+        <div>
+          <h1>PhishGuard</h1>
+          <div class="subtle">Sign in to access detection tools for email, content, and URL checks.</div>
+        </div>
+      </div>
+
+      <form class="login-form" onsubmit="return false;">
+        <div>
+          <label for="loginEmail">Email</label>
+          <input id="loginEmail" type="email" placeholder="you@company.com" />
+        </div>
+        <div>
+          <label for="loginPassword">Password</label>
+          <input id="loginPassword" type="password" placeholder="••••••••" />
+        </div>
+        <div style="display:flex; gap:10px;">
+          <button class="btn" type="button" onclick="mockLogin()">Login</button>
+          <button class="btn ghost" type="button" onclick="fillDemo()">Use Demo</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel" id="optionsPanel" style="display:none;">
+      <div style="display:flex; align-items:center; justify-content:space-between; gap:12px;">
+        <div>
+          <h2>Choose Your Detection</h2>
+          <div class="subtle">Pick a module to start scanning. You can switch any time.</div>
+        </div>
+        <button type="button" class="btn ghost" onclick="logout()">Logout</button>
+      </div>
+      <div class="option-btns">
+        <button type="button" class="active" onclick="redirectToTool('email')">Email Detection</button>
+        <button type="button" onclick="redirectToTool('content')">Content Detection</button>
+        <button type="button" onclick="redirectToTool('url')">URL Detection</button>
+      </div>
+    </section>
+
+    <section class="panel tool-area" id="toolPanel" style="display:none;">
+      <div id="emailTool">
+        <h2>Email Detection</h2>
+        <h3>Detect phishing patterns in full emails.</h3>
+        <textarea id="emailText" placeholder="Paste the full email here..."></textarea>
+        <button class="btn" onclick="checkEmail()">Run Email Detection</button>
+      </div>
+
+      <div id="contentTool" style="display:none;">
+        <h2>Content Detection</h2>
+        <h3>Classify the content as ham or spam.</h3>
+        <textarea id="hamText" placeholder="Paste the email content for ham/spam classification..."></textarea>
+        <button class="btn" onclick="checkHam()">Run Content Detection</button>
+      </div>
+
+      <div id="urlTool" style="display:none;">
+        <h2>URL Detection</h2>
+        <h3>Check if a link is safe or malicious.</h3>
+        <input type="text" id="urlInput" placeholder="https://example.com/login" />
+        <button class="btn" onclick="checkURL()">Run URL Detection</button>
+      </div>
+
+      <div id="result" class="result"></div>
+    </section>
+  </main>
+
+  <script>
+    const BASE_URL = "http://127.0.0.1:5000";
+
+    function showTool(tool) {
+      document.getElementById("emailTool").style.display = tool === "email" ? "block" : "none";
+      document.getElementById("contentTool").style.display = tool === "content" ? "block" : "none";
+      document.getElementById("urlTool").style.display = tool === "url" ? "block" : "none";
+
+      const buttons = document.querySelectorAll("#optionsPanel .option-btns button");
+      buttons.forEach((btn, idx) => {
+        const isActive =
+          (tool === "email" && idx === 0) ||
+          (tool === "content" && idx === 1) ||
+          (tool === "url" && idx === 2);
+        btn.classList.toggle("active", isActive);
+      });
+
+      document.getElementById("result").textContent = "";
+      document.getElementById("result").className = "result";
+    }
+
+    function mockLogin() {
+      const email = document.getElementById("loginEmail").value.trim();
+      const pass = document.getElementById("loginPassword").value.trim();
+      if (!email || !pass) {
+        alert("Enter email and password to continue.");
+        return;
+      }
+      document.getElementById("loginPanel").style.display = "none";
+      document.getElementById("optionsPanel").style.display = "block";
+      alert("Login successful. Choose a detection option.");
+    }
+
+    function fillDemo() {
+      document.getElementById("loginEmail").value = "analyst@phishguard.ai";
+      document.getElementById("loginPassword").value = "demo-access";
+    }
+
+    function redirectToTool(tool) {
+      document.getElementById("optionsPanel").style.display = "block";
+      document.getElementById("toolPanel").style.display = "block";
+      showTool(tool);
+      window.location.hash = tool + "-tool";
+    }
+
+    function logout() {
+      document.getElementById("toolPanel").style.display = "none";
+      document.getElementById("optionsPanel").style.display = "none";
+      document.getElementById("loginPanel").style.display = "block";
+      document.getElementById("loginEmail").value = "";
+      document.getElementById("loginPassword").value = "";
+      document.getElementById("emailText").value = "";
+      document.getElementById("hamText").value = "";
+      document.getElementById("urlInput").value = "";
+      document.getElementById("result").textContent = "";
+      document.getElementById("result").className = "result";
+      window.location.hash = "";
+    }
+
+    async function checkEmail() {
+      const text = document.getElementById("emailText").value;
+      try {
+        const response = await fetch(`${BASE_URL}/predict-email`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ text: text })
+        });
+
+        if (!response.ok) {
+          const textErr = await response.text();
+          throw new Error(`Server error: ${response.status} ${textErr}`);
+        }
+
+        const data = await response.json();
+        showResult(data);
+      } catch (err) {
+        showError(err, "Email check failed");
+      }
+    }
+
+    async function checkHam() {
+      const text = document.getElementById("hamText").value;
+      try {
+        const response = await fetch(`${BASE_URL}/predict-ham`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ text: text })
+        });
+
+        if (!response.ok) {
+          const textErr = await response.text();
+          throw new Error(`Server error: ${response.status} ${textErr}`);
+        }
+
+        const data = await response.json();
+        showResult(data);
+      } catch (err) {
+        showError(err, "Content check failed");
+      }
+    }
+
+    async function checkURL() {
+      const url = document.getElementById("urlInput").value;
+      try {
+        const response = await fetch(`${BASE_URL}/predict-url`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ url: url })
+        });
+
+        if (!response.ok) {
+          const textErr = await response.text();
+          throw new Error(`Server error: ${response.status} ${textErr}`);
+        }
+
+        const data = await response.json();
+        showResult(data);
+      } catch (err) {
+        showError(err, "URL check failed");
+      }
+    }
+
+    function showResult(data) {
+      const result = document.getElementById("result");
+      let html = "";
+      let dangerous = false;
+      if (typeof data.alert === "boolean") {
+        dangerous = data.alert;
+      } else if (data.prediction === "phishing" || data.prediction === "spam") {
+        dangerous = true;
+      }
+
+      if (dangerous) {
+        alert("WARNING: Malicious content detected!");
+        result.className = "result danger";
+        html += `${data.prediction.toUpperCase()} DETECTED<br>`;
+      } else {
+        alert("Safe content");
+        result.className = "result safe";
+        html += "SAFE<br>";
+      }
+
+      if (typeof data.confidence === "number") {
+        html += "Confidence: " + (data.confidence * 100).toFixed(2) + "%";
+      }
+
+      if (data.explanation) {
+        html += "<br><small>" + data.explanation + "</small>";
+      }
+
+      result.innerHTML = html;
+    }
+
+    function showError(err, label) {
+      console.error(label, err);
+      const result = document.getElementById("result");
+      result.className = "result danger";
+      const msg = err && err.message ? err.message : "Failed to contact backend - check server and CORS settings.";
+      result.textContent = msg;
+    }
+  </script>
+</body>
+</html>
